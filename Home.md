@@ -1,8 +1,8 @@
 ## Roadmap 
 
-March 12, 2015
+March 13, 2015
 
-Currently, Adam is working on timed digital output, and Ben is finishing up his work on MouseLight.
+Currently, Adam is working on timed digital output, and Ben is ramping up by familiarizing himself with the Wavesurfer code base.
 
 
 ### Adam's current tasks
