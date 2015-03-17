@@ -2,7 +2,7 @@
 
 March 13, 2015
 
-Currently, Adam is working on timed digital output, and Ben is ramping up by familiarizing himself with the Wavesurfer code base.
+Currently, Adam is working on untimed digital output, and Ben is ramping up by familiarizing himself with the Wavesurfer code base.
 
 
 ### Adam's current tasks
@@ -17,7 +17,7 @@ Currently, Adam is working on timed digital output, and Ben is ramping up by fam
 
 1. Caching of recent data in main memory for use by user hook functions.  (Done.)
 
-1. Timed digital output. 
+1. Timed digital output.  (Done.)
 
 1. Untimed digitial output. 
 
