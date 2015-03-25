@@ -1,8 +1,8 @@
 ## Roadmap 
 
-March 13, 2015
+March 25, 2015
 
-Currently, Adam is working on untimed digital output, and Ben is ramping up by familiarizing himself with the Wavesurfer code base.
+Currently, Adam is working on timed digital input, and Ben is working on spike raster display vs lap position for Magee Lab.
 
 
 ### Adam's current tasks
@@ -19,9 +19,9 @@ Currently, Adam is working on untimed digital output, and Ben is ramping up by f
 
 1. Timed digital output.  (Done.)
 
-1. Untimed digitial output. 
+1. Untimed digitial output.  (On hold.)
 
-1. Timed digital input.
+1. Timed digital input.  (In progress.)
 
 1. Untimed digital input.
 
@@ -33,6 +33,10 @@ Currently, Adam is working on untimed digital output, and Ben is ramping up by f
 
 ### Ben's current tasks
 
+1. Write user hook function to display spike raster vs lap position for Magee Lab.  (In progress.)
+
+1. Add ability to output arbitrary sampled data.  (Needed for testing of #1, in progress.)
+
 1. Implement spike-frequency calculator in the data available hook function, turn on an untimed digital output when spike frequency is above a threshold.  (For Jeff.)
 
 1. Incorporate USB-based position information coming from a virtual reality system.  (For Jeff.)
@@ -42,4 +46,6 @@ Currently, Adam is working on untimed digital output, and Ben is ramping up by f
 ### Longer-term
 
 One of the things that Jeff & Nelson would really like to see is better support for feedback loops operating on time scales down to ~1 ms.  The current architecture of Wavesurfer is not particularly well-suited to this, so we need to think about the best way to make this happen, without breaking all the things that are good about Wavesurfer now.  We have some ideas about this.
+
+
 
