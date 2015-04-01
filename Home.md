@@ -1,8 +1,8 @@
 ## Roadmap 
 
-March 25, 2015
+April 1, 2015
 
-Currently, Adam is working on timed digital input, and Ben is working on spike raster display vs lap position for Magee Lab.
+Currently, Adam is theoretically working on timed digital input, but in practice is mostly fixing bugs as they get discovered by Hidehiko, Jianing, and Ben.  Ben is working on spike raster display vs lap position for Magee Lab, especially in the context of Xinyu's VR rig.
 
 
 ### Adam's current tasks
@@ -35,11 +35,11 @@ Currently, Adam is working on timed digital input, and Ben is working on spike r
 
 1. Write user hook function to display spike raster vs lap position for Magee Lab.  (In progress.)
 
-1. Add ability to output arbitrary sampled data.  (Needed for testing of #1, in progress.)
+1. Add ability to output arbitrary sampled data.  (Done.)
 
 1. Implement spike-frequency calculator in the data available hook function, turn on an untimed digital output when spike frequency is above a threshold.  (For Jeff.)
 
-1. Incorporate USB-based position information coming from a virtual reality system.  (For Jeff.)
+1. Incorporate USB-based position information coming from a virtual reality system.  (In progress.  For Jeff.)
 
 
 
