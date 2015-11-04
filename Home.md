@@ -1,6 +1,6 @@
 ## Roadmap 
 
-June 2, 2015
+November 4, 2015
 
-Currently, Adam is working on a scheme to achieve latencies of ~10 ms for soft real-time control tasks.  But also fixing bugs and implementing minor enhancements as requested by Xinyu.
+Currently, Adam is putting the final touches on release 0.9, which features latencies of <5 ms for soft real-time control tasks.
 
